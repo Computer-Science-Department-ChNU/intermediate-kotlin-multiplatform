@@ -1,4 +1,4 @@
-package ua.edu.chnu.kkn.organise
+package ua.edu.chnu.kkn.organise.data.about
 
 expect class Platform() {
     val osName: String

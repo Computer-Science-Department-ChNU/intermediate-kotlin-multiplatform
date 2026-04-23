@@ -1,4 +1,4 @@
-package ua.edu.chnu.kkn.organise
+package ua.edu.chnu.kkn.organise.data.about
 
 import android.content.res.Resources
 import android.os.Build

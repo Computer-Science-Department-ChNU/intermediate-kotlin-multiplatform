@@ -5,7 +5,7 @@ import androidx.compose.ui.Modifier
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
-import ua.edu.chnu.kkn.organise.ui.about.AboutPage
+import ua.edu.chnu.kkn.organise.ui.about.AboutScreen
 import ua.edu.chnu.kkn.organise.ui.reminders.RemindersPage
 
 @Composable
@@ -25,7 +25,7 @@ fun AppNavHost(
         }
 
         composable(Screen.AboutDevice.route) {
-            AboutPage(
+            AboutScreen(
                 onUpButtonClick = { navController.popBackStack() }
             )
         }

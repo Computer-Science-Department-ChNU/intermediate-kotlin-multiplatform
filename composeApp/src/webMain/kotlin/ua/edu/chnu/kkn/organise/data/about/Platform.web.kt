@@ -1,4 +1,4 @@
-package ua.edu.chnu.kkn.organise
+package ua.edu.chnu.kkn.organise.data.about
 
 actual class Platform actual constructor() {
     actual val osName: String
